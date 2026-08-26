@@ -199,3 +199,9 @@ modules and explicit CLI commands without changing the read-only room parser.
 The project also intentionally does not implement message posting, DID creation,
 private-key loading, signing, passphrase handling, paid APIs, or API-key-based
 models.
+
+## Attribution
+
+The original Technocore Research Agent project was created and is maintained by
+[JDNINJAH2](https://github.com/JDNINJAH2). It is available under the MIT License;
+see `LICENSE` for details.
